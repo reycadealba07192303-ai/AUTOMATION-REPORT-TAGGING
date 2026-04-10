@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "C:/Program Files/Python314/python.exe",
+  "python.analysis.extraPaths": [
+    "C:/Program Files/Python314/Lib/site-packages",
+    "C:/Users/reyca/AppData/Roaming/Python/Python314/site-packages",
+    "${workspaceFolder}/backend"
+  ],
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.reportMissingImports": "none",
+  "css.lint.unknownAtRules": "ignore"
+}
